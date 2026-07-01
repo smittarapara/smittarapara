@@ -132,16 +132,6 @@ I strongly believe that the future of education lies in combining academic excel
 
 ---
 
-# 🏆 GitHub Trophies
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=smittarapara&theme=onedark&margin-w=15&margin-h=15"/>
-
-</p>
-
----
-
 # 🎓 Teaching Areas
 
 - Artificial Intelligence
@@ -159,15 +149,16 @@ I strongly believe that the future of education lies in combining academic excel
 
 # 📜 Certifications
 
-✔ AWS Machine Learning
-
-✔ Python Developer
-
-✔ Data Visualization
-
-✔ Faculty Development Programs (FDP)
-
-✔ AI & Machine Learning
+- 🏅 AWS Academy Graduate – Cloud Security Foundations
+- 🏅 AWS Academy Graduate – Data Engineering
+- 🏅 AWS Academy Graduate – Machine Learning for Natural Language Processing (NLP)
+- 🏅 AWS Academy Graduate – Generative AI Foundations
+- 🏅 AWS Academy Graduate – Machine Learning Foundations
+- 🏅 AWS Academy Educator
+- 🏅 Data Visualization: Empowering Business with Effective Insights (Tata Group)
+- 🏅 Python Developer Certification
+- 🏅 Faculty Development Programs (FDPs)
+- 🏅 AI & Machine Learning Certifications
 
 ---
 
