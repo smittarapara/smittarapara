@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Smit Tarapara</h1>
 
 <h3 align="center">
-Assistant Professor • Machine Learning Developer • AI Researcher
+Assistant Professor • AI & ML Engineer • AI Researcher
 </h3>
 
 <p align="center">
